@@ -14,7 +14,7 @@
   },
   "dependencies": {
     "geist": "^1.9.2",
-    "next": "16.6.0-canary.9",
+    "next": "16.6.0-canary.12",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },
@@ -26,5 +26,5 @@
     "oxfmt": "^0.82.0",
     "typescript": "^7.0.2"
   },
-  "packageManager": "pnpm@12.26.0"
+  "packageManager": "pnpm@12.29.0"
 }
