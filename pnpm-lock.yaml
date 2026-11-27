@@ -186,8 +186,8 @@ importers:
   .:
     dependencies:
       geist:
-        specifier: ^1.9.2
-        version: 1.9.2(next@16.6.0-canary.12(@types/node@26.6.11)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))
+        specifier: ^1.10.0
+        version: 1.10.0(next@16.6.0-canary.12(@types/node@26.6.11)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))
       next:
         specifier: 16.6.0-canary.12
         version: 16.6.0-canary.12(@types/node@26.6.11)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -780,10 +780,13 @@ packages:
     resolution: {integrity: sha512-Btj2BOOO83o3WyH59e8MgXsxEQVcarkUOpEYrubB0urwnN10yQ364rsiByU11nZlqWYZm05i/of7io4mzihBtQ==}
     engines: {node: '>=8'}
 
-  geist@1.9.2:
-    resolution: {integrity: sha512-UU1x2q5Khob0+i4csFvXk1Ki4DePdu7xISuXyEcj1tzQMg64oN7Kbuy4e5z5QhcUWbbvOMJNs3ZxYQqpsEMV3w==}
+  geist@1.10.0:
+    resolution: {integrity: sha512-se//HRh8eqvCv5jtWppNgmtAegg9tDHEfLJJcd7uJTDD0PLNwD3HcLQISGXzksmKGEEqSOK2mAxU3foHLI1fjQ==}
     peerDependencies:
       next: '>=13.2.0'
+    peerDependenciesMeta:
+      next:
+        optional: true
 
   husky@9.1.7:
     resolution: {integrity: sha512-5gs5ytaNjBrh5Ow3zrvdUUY+0VxIuWVL4i9irt6friV+BqdCfmV11CQTWMiBYWHbXhco+J1kHfTOUkePhCDvMA==}
@@ -1226,8 +1229,8 @@ snapshots:
   detect-libc@2.1.2:
     optional: true
 
-  geist@1.9.2(next@16.6.0-canary.12(@types/node@26.6.11)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)):
-    dependencies:
+  geist@1.10.0(next@16.6.0-canary.12(@types/node@26.6.11)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)):
+    optionalDependencies:
       next: 16.6.0-canary.12(@types/node@26.6.11)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
 
   husky@9.1.7: {}
